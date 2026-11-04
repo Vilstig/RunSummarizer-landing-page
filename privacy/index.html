@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · RunSummarizer</title>
+  <meta name="description" content="How RunSummarizer collects, uses and protects your data.">
+  <meta name="theme-color" content="#f4f4f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#18181a" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" href="/logo-128.png">
+  <link rel="apple-touch-icon" href="/logo-180.png">
+  <link rel="alternate" hreflang="pl" href="/pl/polityka-prywatnosci/">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <img src="/logo-128.png" alt="" width="32" height="32">
+        RunSummarizer
+      </a>
+      <a class="nav-link" href="/pl/polityka-prywatnosci/" hreflang="pl" lang="pl">Polski</a>
+    </div>
+  </header>
+
+  <main class="wrap doc">
+    <h1>Privacy Policy and GDPR Information Notice</h1>
+    <p class="updated">Version 1.2 · Effective 4 November 2026</p>
+
+    <p>RunSummarizer is a non-commercial student project. This notice explains what personal data the app processes, why, on what legal basis, who else handles it and what rights you have under the General Data Protection Regulation (GDPR).</p>
+
+    <h2>1. Joint controllers</h2>
+    <p>Your personal data is jointly controlled, within the meaning of Articles 4(7) and 26 GDPR, by the members of the student project team:</p>
+    <ul>
+      <li>Filip Janas</li>
+      <li>Jakub Porada</li>
+      <li>Dawid Wyskwarski</li>
+      <li>Adam Żekieć</li>
+    </ul>
+    <p>Wrocław University of Science and Technology, Faculty of Information and Communication Technology, Applied Computer Science. Academic supervisor: Rafał Palak.</p>
+    <p><strong>Contact point:</strong> <a href="mailto:280562@student.pwr.edu.pl">280562@student.pwr.edu.pl</a>. Use this address for any data protection question, to withdraw consent or to exercise your rights.</p>
+    <p>The joint controllers decide together on the purposes and means of processing. They have agreed that all requests from users go through the contact point above and are handled by the team as a whole. You may nevertheless exercise your rights against any one of them. The project is purely educational and research-based, with no commercial or marketing purpose.</p>
+
+    <h2>2. Data we process</h2>
+
+    <h3>Your account</h3>
+    <p>Sign-up and sign-in are handled by Clerk (see section 5). Clerk stores your email address and the data needed to keep you signed in, such as your session and the IP address and browser you sign in from. The app itself stores only the user ID that Clerk assigns to you.</p>
+
+    <h3>Data you enter in the app</h3>
+    <ul>
+      <li>Optional profile details: age, sex, height and maximum heart rate.</li>
+      <li>Your heart-rate zones.</li>
+      <li>Changes you make to your runs: edited summaries, lap corrections and how laps are grouped into segments.</li>
+    </ul>
+
+    <h3>Data from the services you connect</h3>
+    <p>You can connect intervals.icu, Strava or both. Each is a separate connection that you authorise separately with OAuth 2.0, and we only read data, never change anything in your account there. From each connected service we import your running activities. For each run we store:</p>
+    <ul>
+      <li>your user ID on that service,</li>
+      <li>the run's name, start time and time zone, distance, duration, pace or speed and elevation,</li>
+      <li>heart rate: average, maximum and time in each zone,</li>
+      <li>laps, and time-series data recorded during the run: time, distance, heart rate, speed and altitude,</li>
+      <li>the activity record as the service returned it. Depending on the service and your settings there, this can include the start location and a map of the route.</li>
+    </ul>
+    <p>We also store the access tokens that let us read your activities. They are encrypted before they are saved. We never receive your intervals.icu or Strava password or any payment details, and we do not track your location live.</p>
+    <p>Activities that reached intervals.icu by syncing from Strava are not imported through the intervals.icu connection, in line with Strava's API restrictions. Strava activities are imported only through a direct Strava connection.</p>
+
+    <h3>Health data</h3>
+    <p>Heart rate, heart-rate zones and maximum heart rate are data concerning health, a special category of personal data under Article 9(1) GDPR. We process them only with your explicit consent.</p>
+
+    <h3>Technical data</h3>
+    <p>Our servers keep short-lived logs of requests, which include IP addresses, to keep the service secure and to investigate errors.</p>
+
+    <h2>3. Purposes and legal bases</h2>
+    <div class="table-scroll">
+      <table class="purposes">
+        <thead>
+          <tr><th scope="col">Purpose</th><th scope="col">Data</th><th scope="col">Legal basis</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Providing the app: importing runs, recognising the workout type, splitting runs into segments, writing summaries, search, calendar and trends</td>
+            <td>Account, profile, activity data</td>
+            <td>Art. 6(1)(a) GDPR: your consent</td>
+          </tr>
+          <tr>
+            <td>Heart-rate analysis: time in zones, heart rate per segment</td>
+            <td>Heart rate, heart-rate zones, maximum heart rate</td>
+            <td>Art. 9(2)(a) GDPR: your explicit consent</td>
+          </tr>
+          <tr>
+            <td>Validating the analysis algorithms as part of the academic project</td>
+            <td>Anonymised activity data from intervals.icu only</td>
+            <td>Art. 6(1)(a) GDPR: your separate, optional consent</td>
+          </tr>
+          <tr>
+            <td>Keeping the service secure and investigating errors</td>
+            <td>Technical data</td>
+            <td>Art. 6(1)(f) GDPR: our legitimate interest in a secure service</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Strava data is never used for research or algorithm validation.</p>
+    <p>Giving your data is voluntary. Without an account and at least one connected service, the app cannot import or summarise your runs.</p>
+
+    <h2>4. Where the data comes from</h2>
+    <p>Activity data comes from intervals.icu and Strava, based on the access you grant to each of them. Data recorded by third-party devices (such as Garmin) is shown in line with the manufacturer's attribution requirements.</p>
+
+    <h2>5. Who receives the data, and transfers outside the EEA</h2>
+    <p>We do not sell, rent or disclose your data to commercial entities, advertisers or data brokers. Results presented in academic documentation are anonymised or aggregated so that no individual can be identified.</p>
+    <p>We use these service providers, who process data only on our instructions under data processing agreements:</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th scope="col">Provider</th><th scope="col">What for</th><th scope="col">Where</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Amazon Web Services</td><td>Hosting the app and its database</td><td>European Union</td></tr>
+          <tr><td>Clerk</td><td>Account sign-up and sign-in</td><td>United States</td></tr>
+          <tr><td>Cloudflare</td><td>Domain name system and hosting of this website</td><td>Global network</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Your activity data, profile and heart-rate data are stored in the European Union. Clerk processes your sign-in data in the United States, and Cloudflare may handle network traffic outside the EEA. These transfers are covered by the EU–US Data Privacy Framework and the EU Standard Contractual Clauses.</p>
+    <p>intervals.icu and Strava receive requests from us only when you connect them and when we import your activities. Their own privacy policies apply to the data they hold.</p>
+
+    <h2>6. Security and retention</h2>
+    <p><strong>Security.</strong> All connections are encrypted with TLS (HTTPS). Access tokens are encrypted in the database. Only authorised members of the project team have access to the database and the keys.</p>
+    <p><strong>Retention.</strong> We keep your data only for the duration and assessment of the academic project, and no later than <strong>30 June 2027</strong>. On that date all personal data and activity records are permanently deleted. Before then:</p>
+    <ul>
+      <li><strong>Deleting your account</strong> in the app's settings permanently deletes your profile, heart-rate zones, connection details and all imported runs.</li>
+      <li><strong>Disconnecting a service</strong> in the app's settings, or revoking access in intervals.icu or Strava, stops new imports and deletes the stored tokens. Runs already imported stay in your account until you delete your account or ask us to delete them.</li>
+    </ul>
+
+    <h2>7. Your rights</h2>
+    <ol>
+      <li><strong>Withdraw consent at any time</strong>, by deleting your account or by writing to the contact point. Withdrawal does not affect the lawfulness of processing before it.</li>
+      <li><strong>Erasure</strong> (Art. 17 GDPR): delete your account in the app, or ask us by email and we will delete all your data within 48 hours.</li>
+      <li><strong>Access</strong> (Art. 15 GDPR) and a copy of your data.</li>
+      <li><strong>Data portability</strong> (Art. 20 GDPR): receive the data you gave us in a machine-readable format.</li>
+      <li><strong>Rectification</strong> (Art. 16 GDPR) and <strong>restriction of processing</strong> (Art. 18 GDPR).</li>
+      <li><strong>Object</strong> (Art. 21 GDPR) to processing based on our legitimate interest.</li>
+      <li><strong>Complain to a supervisory authority.</strong> In Poland this is the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych), ul. Stawki 2, 00-193 Warsaw.</li>
+    </ol>
+
+    <h2>8. Automated decision-making and profiling</h2>
+    <p>The app performs mathematical and statistical calculations on your training data, for example to recognise the workout type. It makes no automated decisions that produce legal effects concerning you or similarly significantly affect you within the meaning of Article 22 GDPR.</p>
+
+    <h2>9. Cookies</h2>
+    <p>The app uses only the cookies needed to keep you signed in, set by Clerk. Neither this website nor the app uses analytics or advertising trackers.</p>
+
+    <h2>10. Age</h2>
+    <p>RunSummarizer is intended for people aged 16 or over. We do not knowingly process data of younger children.</p>
+
+    <h2>11. Changes</h2>
+    <p>If this notice changes, we will update the version and date at the top. If a change affects how we use data you have already given us, we will tell you in the app before it takes effect and, where needed, ask for your consent again.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 RunSummarizer. A non-commercial student project. Not affiliated with Strava or intervals.icu.</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/pl/polityka-prywatnosci/" hreflang="pl" lang="pl">Polityka prywatności</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
