@@ -25,7 +25,7 @@
 
   <main class="wrap doc">
     <h1>Privacy Policy and GDPR Information Notice</h1>
-    <p class="updated">Version 1.2 · Effective 4 November 2026</p>
+    <p class="updated">Version 1.3 · Effective 8 November 2026</p>
 
     <p>RunSummarizer is a non-commercial student project. This notice explains what personal data the app processes, why, on what legal basis, who else handles it and what rights you have under the General Data Protection Regulation (GDPR).</p>
 
@@ -54,15 +54,15 @@
     </ul>
 
     <h3>Data from the services you connect</h3>
-    <p>You can connect intervals.icu, Strava or both. Each is a separate connection that you authorise separately with OAuth 2.0, and we only read data, never change anything in your account there. From each connected service we import your running activities. For each run we store:</p>
+    <p>You can connect one or more of these services: intervals.icu, Strava and Garmin Connect. Each is a separate connection that you authorise separately through the service's own sign-in (OAuth), and we only read data, never change anything in your account there. From each connected service we import your running activities. For each run we store:</p>
     <ul>
       <li>your user ID on that service,</li>
       <li>the run's name, start time and time zone, distance, duration, pace or speed and elevation,</li>
       <li>heart rate: average, maximum and time in each zone,</li>
       <li>laps, and time-series data recorded during the run: time, distance, heart rate, speed and altitude,</li>
-      <li>the activity record as the service returned it. Depending on the service and your settings there, this can include the start location and a map of the route.</li>
+      <li>the activity record as the service returned it, including the original activity file where the service provides one. Depending on the service and your settings there, this can include the start location and a map of the route.</li>
     </ul>
-    <p>We also store the access tokens that let us read your activities. They are encrypted before they are saved. We never receive your intervals.icu or Strava password or any payment details, and we do not track your location live.</p>
+    <p>We also store the access tokens that let us read your activities. They are encrypted before they are saved. We never receive your password for any connected service or any payment details, and we do not track your location live.</p>
     <p>Activities that reached intervals.icu by syncing from Strava are not imported through the intervals.icu connection, in line with Strava's API restrictions. Strava activities are imported only through a direct Strava connection.</p>
 
     <h3>Health data</h3>
@@ -101,11 +101,11 @@
         </tbody>
       </table>
     </div>
-    <p>Strava data is never used for research or algorithm validation.</p>
+    <p>Data from Strava and Garmin Connect is never used for research or algorithm validation.</p>
     <p>Giving your data is voluntary. Without an account and at least one connected service, the app cannot import or summarise your runs.</p>
 
     <h2>4. Where the data comes from</h2>
-    <p>Activity data comes from intervals.icu and Strava, based on the access you grant to each of them. Data recorded by third-party devices (such as Garmin) is shown in line with the manufacturer's attribution requirements.</p>
+    <p>Activity data comes from the services you connect: intervals.icu, Strava and Garmin Connect, based on the access you grant to each of them. Data recorded by a manufacturer's device is shown in line with that manufacturer's attribution requirements.</p>
 
     <h2>5. Who receives the data, and transfers outside the EEA</h2>
     <p>We do not sell, rent or disclose your data to commercial entities, advertisers or data brokers. Results presented in academic documentation are anonymised or aggregated so that no individual can be identified.</p>
@@ -123,14 +123,14 @@
       </table>
     </div>
     <p>Your activity data, profile and heart-rate data are stored in the European Union. Clerk processes your sign-in data in the United States, and Cloudflare may handle network traffic outside the EEA. These transfers are covered by the EU–US Data Privacy Framework and the EU Standard Contractual Clauses.</p>
-    <p>intervals.icu and Strava receive requests from us only when you connect them and when we import your activities. Their own privacy policies apply to the data they hold.</p>
+    <p>The services you connect receive requests from us only when you connect them and when we import your activities. Their own privacy policies apply to the data they hold.</p>
 
     <h2>6. Security and retention</h2>
     <p><strong>Security.</strong> All connections are encrypted with TLS (HTTPS). Access tokens are encrypted in the database. Only authorised members of the project team have access to the database and the keys.</p>
     <p><strong>Retention.</strong> We keep your data only for the duration and assessment of the academic project, and no later than <strong>30 June 2027</strong>. On that date all personal data and activity records are permanently deleted. Before then:</p>
     <ul>
       <li><strong>Deleting your account</strong> in the app's settings permanently deletes your profile, heart-rate zones, connection details and all imported runs.</li>
-      <li><strong>Disconnecting a service</strong> in the app's settings, or revoking access in intervals.icu or Strava, stops new imports and deletes the stored tokens. Runs already imported stay in your account until you delete your account or ask us to delete them.</li>
+      <li><strong>Disconnecting a service</strong> in the app's settings, or revoking access in that service, stops new imports and deletes the stored tokens. Runs already imported stay in your account until you delete your account or ask us to delete them.</li>
     </ul>
 
     <h2>7. Your rights</h2>
@@ -159,7 +159,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>© 2026 RunSummarizer. A non-commercial student project. Not affiliated with Strava or intervals.icu.</p>
+      <p>© 2026 RunSummarizer. A non-commercial student project. Not affiliated with Strava, intervals.icu or Garmin.</p>
       <nav class="footer-links" aria-label="Footer">
         <a href="/">Home</a>
         <a href="/privacy/">Privacy policy</a>
