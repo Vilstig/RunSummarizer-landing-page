@@ -4,9 +4,9 @@
   --fg: #09090b;
   --muted: #52525b;
   --border: #e4e4e7;
-  --primary: #d13232;
+  --primary: #fc5200;
   --primary-fg: #ffffff;
-  --accent: #fff1f1;
+  --accent: #fff1eb;
   --radius: 14px;
   --max: 64rem;
   color-scheme: light;
@@ -19,9 +19,9 @@
     --fg: #fafafa;
     --muted: #a1a1aa;
     --border: rgba(255, 255, 255, 0.08);
-    --primary: #ff5756;
+    --primary: #fc5200;
     --primary-fg: #18181a;
-    --accent: #2e1d1f;
+    --accent: #2e1e18;
     color-scheme: dark;
   }
 }
@@ -72,7 +72,14 @@ a:focus-visible,
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.75rem;
   min-height: 3.5rem;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
 }
 
 .brand {
@@ -99,6 +106,24 @@ a:focus-visible,
 
 .nav-link:hover {
   color: var(--fg);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.375rem 0.875rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--primary-fg);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.button:hover {
+  opacity: 0.9;
 }
 
 /* Hero */
